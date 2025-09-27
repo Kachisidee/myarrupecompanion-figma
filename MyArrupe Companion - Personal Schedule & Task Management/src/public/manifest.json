@@ -1,0 +1,22 @@
+{
+  "name": "MyArrupeCompanion",
+  "short_name": "MA",
+  "description": "Personal assistant for AJU students to stay organized with daily schedules, tasks, and responsibilities",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1e3a8a",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}
